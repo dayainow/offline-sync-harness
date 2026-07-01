@@ -1,0 +1,42 @@
+{
+  "name": "offline-sync-harness",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Offline storage, retry queue, and network recovery sync scenario harness",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "offline-sync-harness": "./bin/offline-sync-harness.mjs"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "clean": "rm -rf dist",
+    "test": "npm run build && node test/run-tests.mjs"
+  },
+  "keywords": [
+    "offline",
+    "sync",
+    "queue",
+    "expo",
+    "react-native",
+    "harness"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dayainow/offline-sync-harness.git"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": "^18 || ^20 || >=22"
+  },
+  "license": "MIT"
+}
